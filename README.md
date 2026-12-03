@@ -9,13 +9,20 @@ Air dates completed: 1978-4-24 through 1978-4-27
 Next episode to transcribe: https://archive.org/details/cardsharks1978-bmp/S1978E005_Card_Sharks_1978_04_28_005.mp4
 
 
-sqlite> PRAGMA table_info(questions);    
+sqlite> PRAGMA table_info(questions);
+
 0|episode|INTEGER|0||0
+
 1|year|INTEGER|0||0
+
 2|month|INTEGER|0||0
+
 3|day|INTEGER|0||0
+
 4|questionNumber|INTEGER|0||0
+
 5|question|TEXT|0||0
+
 6|answer|INTEGER|0||0
 
 Command format to add new question:

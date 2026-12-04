@@ -2,7 +2,7 @@
 
 ## "ACE IS HIGH, DUCE IS LOW, CALL IT RIGHT AND WIN THE DOUGH!"
 
-This is a sqlite3 Database of poll questions I've personally transcribed from the TV game show Card Sharks. Each uestion is transcribed as closely as possible, but may contain minor discrepancies and/or typos. -DL
+This is a sqlite3 Database of poll questions I've personally transcribed from the TV game show Card Sharks. Each question is transcribed as closely as possible, but may contain minor discrepancies and/or typos. -DL
 
 Most recently completed episode: 017
 

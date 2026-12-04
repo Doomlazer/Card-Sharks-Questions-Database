@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang=en>
+    <head>
+        <meta charset=utf-8>
+        <title>Card-Sharks-Questions-Database</title>
+    </head>
+    <body>
+        <p>sqlite3 database of Card Sharks questions</p>
+        <p id='p' style='white-space: pre-line'></p>
+    </body>
+    <script src="./sql-wasm-inline.js"></script>
+    <script>
+        async function main() {
+            const SQL = await initSqlJs();
+            const response = await fetch("./cardSharks.sqlite");
+            if (!response.ok) {
+                throw new Error(`Failed to load database: ${response.status}`);
+            }
+            const buffer = await response.arrayBuffer();
+            const db = new SQL.Database(new Uint8Array(buffer));
+            //console.log("Database loaded:", db);
+
+            const questions = db.exec("SELECT question FROM questions")[0].values;
+            let paragraph = document.getElementById("p");
+            for (let i = 0; i < questions.length; i++) {
+                let text = document.createTextNode(questions[i][0]+'\n');
+                paragraph.appendChild(text);
+            }
+        }
+
+        main().catch(console.error);
+    </script>
+</html>
